@@ -225,3 +225,42 @@ html { scroll-behavior: smooth; }
 .footer-nav { margin-top: 8px; }
 .footer-nav a { color: var(--text); text-decoration: none; margin-right: 10px; }
 .footer-nav a:hover, .footer-nav a:focus { text-decoration: underline; }
+
+
+.note-form {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+.note-form .field { margin-bottom: 10px; }
+.note-form label { display: block; margin-bottom: 6px; color: var(--muted); }
+.note-form input[type="text"], .note-form input[type="email"], .note-form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #0b0d10;
+  color: var(--text);
+}
+.note-form button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.note-form .btn-cancel { margin-left: 10px; color: var(--muted); text-decoration: none; }
+
+.grid.notes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.note-item { padding: 12px; }
+.note-header { display: flex; gap: 8px; align-items: baseline; justify-content: space-between; }
+.note-header strong { font-size: 1rem; }
+.note-date { color: var(--muted); font-size: 0.9rem; }
+.note-body p { margin: 8px 0 0; color: var(--text); }
+.note-actions { margin-top: 8px; }
+.note-actions .link { background: none; border: none; color: var(--accent); cursor: pointer; text-decoration: underline; padding: 0; }
+.errors { background: rgba(193,18,31,0.06); border: 1px solid rgba(193,18,31,0.18); padding: 10px; border-radius: 8px; margin-bottom: 10px; }
+.errors ul { margin: 0; padding-left: 18px; color: var(--text); }
+

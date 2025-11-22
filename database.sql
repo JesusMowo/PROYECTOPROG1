@@ -1,0 +1,13 @@
+
+CREATE DATABASE IF NOT EXISTS `portafolio` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE `portafolio`;
+
+CREATE TABLE IF NOT EXISTS `notas` (
+  `id` INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  `nombreyapellido` VARCHAR(255) NOT NULL,
+  `usuario` VARCHAR(255) DEFAULT NULL,
+  `email` VARCHAR(255) NOT NULL,
+  `nota` VARCHAR(1000) NOT NULL,
+  `fechanota` VARCHAR(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+

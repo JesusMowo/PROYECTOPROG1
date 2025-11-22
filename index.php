@@ -1,3 +1,6 @@
+<?php
+require_once __DIR__ . '/controllers/notesController.php';
+?>
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -104,6 +107,17 @@
         </div>
       </div>
     </section>
+
+    <section id="notas" class="section">
+      <div class="container">
+        <h2>Comentarios / Notas</h2>
+        <?php include __DIR__ . '/views/notes_form.php'; ?>
+        <hr />
+        <h3>Notas enviadas</h3>
+        <?php include __DIR__ . '/views/notes_list.php'; ?>
+      </div>
+    </section>
+
   </main>
   <footer class="site-footer">
     <div class="container">
